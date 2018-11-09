@@ -1,0 +1,82 @@
+<!-- * [MyAnimeEntry entry is not correct](#myanimeentry-entry-is-not-correct)
+* [The Series uses an episode offset](#the-series-uses-an-episode-offset) 
+
+*** -->
+
+
+<!-- * [MyAnimeEntry entry is not correct](#myanimeentry-entry-is-not-correct)
+* [The Series uses an episode offset](#the-series-uses-an-episode-offset) 
+
+*** -->
+
+
+### MyAnimeEntry entry is not correct
+<details>
+<summary>[click]</summary>
+<img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif'>
+</details>  
+
+
+### The Series uses an episode offset
+<details>
+<summary>[click]</summary>
+<img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif'>
+</details>
+
+
+### Updating myanimelist entry fails  
+<details>
+<summary>[click]</summary>  
+
+Data could be corrupt throw another sync utilities. Please remove it from Mal and re add it. 
+</details>
+
+### Firefox can't use MAL session
+
+<details>
+<summary>[click]</summary>  
+
+Revert the option `network.cookie.cookieBehavior` and `privacy.firstparty.isolate` on the page `about:config` back to default [0]. Make sure to restart the browser!
+</details>
+
+### Cannot open MAL-links from miniMAL on 9anime  
+<details>
+<summary>[click]</summary>  
+
+Easylist has added a rule for 9anime.is which blocks you from opening MAL-links from miniMAL.
+
+<img src='https://i.imgur.com/DXMeXEG.png'>
+
+
+___  
+
+**You can fix this in two ways.**
+
+**From the "uBlock Origin" or "Nano Adblocker" logger**
+1. Open miniMAL.  
+2. Open the logger as indicated in the first screenshot.  
+3. Click on the MAL link in miniMAL.  
+4. In the logger, you should now see an entry similar to the one in the second screenshot. Click the indicated area for that entry.  
+5. Select `*` from the context menu. *Task.1 in the third screenshot.*  
+6. Next to `https://myanimelist.net/anime/` click the area, which turns green on mouseover. *Task.2 from the third screenshot.*  
+7. Click the lock-icon to save the rule. *Task.3 from the third screenshot.*  
+<details>
+<summary>[Screenshots]</summary>
+<img src='https://i.imgur.com/PMU2t2r.png'>  
+<img src='https://i.imgur.com/WqOeVF3.png'>  
+<img src='https://i.imgur.com/tcqPLrj.png'>
+</details>  
+
+___  
+
+**From the "uBlock Origin" or "Nano Adblocker" settings tab: "My rules"**
+1. Click **Edit**  
+2. Add `* https://myanimelist.net/anime/ popup allow` to the temporary rules.  
+3. Click **Commit**  
+<details>
+<summary>[Screenshot]</summary>
+<img src='https://i.imgur.com/o9PZafm.png'>
+</details>
+</details>
+
+___
