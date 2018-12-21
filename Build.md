@@ -18,7 +18,7 @@ npm run dev:webextension:popup
 npm run dev:webextension:background
 ```
 ### Adding new page [TODO: Extend Description]
-Example: https://github.com/lolamtisch/MALSync/commit/718f78f1970fe83122ad4c71cbca1ab497ed250a
+Example: https://github.com/lolamtisch/MALSync/commit/718f78f1970fe83122ad4c71cbca1ab497ed250a  
 You are free to add support for new pages, but you will somewhat be responsible to fix it. Just let me know beforehand in [Discord](https://discordapp.com/invite/cTH4yaw).  
 The structure can be found in the `pageInterface` in this [file](https://github.com/lolamtisch/MALSync/blob/master/src/pages/pageInterface.ts) (attributes with a `?` are optional).  
 Just create a new folder for the page there, just like the other pages are implemented and then import it in this [file](https://github.com/lolamtisch/MALSync/blob/master/src/pages/pages.ts).  
