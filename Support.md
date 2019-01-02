@@ -6,3 +6,5 @@ Then join the [discord](https://discord.gg/cTH4yaw) chat server.
 
 ## Features or Bugs
 You can create an Issue for that [[here]](https://github.com/lolamtisch/MALSync/issues).
+
+email: lolamtisch@gmail.com
