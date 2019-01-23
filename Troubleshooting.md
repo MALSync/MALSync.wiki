@@ -14,7 +14,6 @@
 <details>
 <summary>[click]</summary>
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif'>
-If it does not exist on MAL leave the field 'MyAnimeList Url' empty and update.
 </details>  
 
 
