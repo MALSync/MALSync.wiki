@@ -1,0 +1,22 @@
+The Emby and Plex are not that straigt forward as the other pages. Please read carefully.
+
+# Plex
+url: app.plex.tv
+### Requirements
+- Works only with the admin account. Must have the permission to download videos.
+- The library name has to contain the word anime, this is needed to make sure it does not try to sync western movies.
+
+### How to get it to work?
+MAL-Sync needs to retrive your current api-token. You only have to open any video and click on the red more option button.
+It revert to normal if everything is done and you are ready to go.
+
+# Emby
+url: app.emby.media
+### Requirements
+- The series needs to have the genre `Anime` or it wont recognize it. If it has not add it by hand.
+
+### How to get it to work?
+MAL-Sync needs to retrieve your current api-token. Just open the video player with any video and that is it.
+I would recommend to use Emby with the Anime plugin and disabling series merging.
+
+
