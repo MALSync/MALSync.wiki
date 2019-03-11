@@ -1,4 +1,4 @@
-The Emby and Plex are not that straigt forward as the other pages. Please read carefully.
+The Emby and Plex implementations are not that straigt forward as the other pages. Please read carefully.
 
 # Plex
 url: app.plex.tv
