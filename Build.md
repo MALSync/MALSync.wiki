@@ -1,7 +1,13 @@
 ### Initial Build
+Linux:
 ```
 npm install   
 npm run build
+```
+Windows:
+```
+npm install   
+npm run build:win
 ```
 The userscipt and webextension can then be found in the `dist` folder.
 
