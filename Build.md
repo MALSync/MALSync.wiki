@@ -1,4 +1,6 @@
 ### Initial Build
+First clone the repository to a folder.
+
 Linux:
 ```
 npm install   
