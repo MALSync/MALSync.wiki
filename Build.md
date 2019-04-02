@@ -19,10 +19,9 @@ After the initial build it possible to use one of the following commands for fas
 npm run dev:webextension:userscript
 ```
 
-The extension has 3 separate parts. But the content is probably the most important one for you.
+The extension has 2 separate parts. But the content is probably the most important one for you.
 ```
 npm run dev:webextension:content
-npm run dev:webextension:popup
 npm run dev:webextension:background
 ```
 ### Adding new page [TODO: Extend Description]
