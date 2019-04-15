@@ -6,7 +6,7 @@ You can set them on this page:
 
 ### Firefox
 You can set them on this page:  
-about:addons
+about:addons  
 Make sure to click on the gear to show them.
 
 ### Userscript
