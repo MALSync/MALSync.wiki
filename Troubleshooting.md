@@ -39,6 +39,17 @@ Data could be corrupt throw another sync utilities. Please remove it from Mal an
 Revert the option `network.cookie.cookieBehavior` and `privacy.firstparty.isolate` on the page `about:config` back to default [0]. Make sure to restart the browser!
 </details>
 
+### Auto fullscreen doesn't work in firefox
+
+<details>
+<summary>[click]</summary> 
+
+On the `about:config` page search for the following key and set it to false
+
+```full-screen-api.allow-trusted-requests-only```
+
+</details>
+
 ### Cannot open MAL-links from miniMAL on 9anime  
 <details>
 <summary>[click]</summary>  
