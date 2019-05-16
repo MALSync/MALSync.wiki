@@ -1,5 +1,5 @@
 ### What is local Sync?
-It is a fallback for entries that don't exist on MAL/Anilist/Kitsu. Allowing you to use all the MAL-Sync features.  
+It is a fallback for entries that don't exist on MAL/Anilist/Kitsu. Allowing you to use all the MAL-Sync features.
 It saves everything locally on your PC. So keep in mind that changing PC or clearing your browser data could result in **data loss**.
 
 ### Where do I find the saved data?
