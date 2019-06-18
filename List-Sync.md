@@ -1,3 +1,5 @@
+Sync the anime/manga states between MAL, anilist and kitsu
+
 ## List Mirroring
 This is the only mode that is currently Implemented. It simply overwrites all slaves with the values of the Master, without doing any checking. So make sure you only change values on the master page. The master is the sync page selected in the miniMAL settings. The script can not delete entries just add and modify.
 
