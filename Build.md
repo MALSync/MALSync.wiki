@@ -16,7 +16,7 @@ The userscipt and webextension can then be found in the `dist` folder.
 ### Dev
 After the initial build it possible to use one of the following commands for faster and automatic building on file change. 
 ```
-npm run dev:webextension:userscript
+npm run dev:userscript
 ```
 
 The extension has 2 separate parts. But the content is probably the most important one for you.
