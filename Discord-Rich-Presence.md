@@ -1,7 +1,12 @@
 Discord unfortunately requires an application for communication. Please follow the steps bellow:
 1. Install this extension and **application**  
-<a href="https://chrome.google.com/webstore/detail/discord-rich-presence/agnaejlkbiiggajjmnpmeheigkflbnoo" target="_blank">Chrome</a>  
-<a href="https://addons.mozilla.org/firefox/addon/discord-rich-presence/" target="_blank">Firefox</a>
+  <a href="https://chrome.google.com/webstore/detail/discord-rich-presence/agnaejlkbiiggajjmnpmeheigkflbnoo" target="_blank">Chrome</a>   
+       <a href="https://addons.mozilla.org/firefox/addon/discord-rich-presence/" target="_blank">Firefox</a>  
+  a) Click on your browser link above and install the extension    
+  b) After installation an **Important** message tab would open to install a program, click on the link to download the program  
+  c) After downloading the zip, unzip it  
+  d) Run exe file in the unzipped folder  
+  e) Run the bat file if you want to automatically run the programm on startup  
 
 2. Make sure you desktop client is running and the game activity is enabled in the discord settings.
 
