@@ -6,3 +6,5 @@ Discord unfortunately requires an application for communication. Please follow t
 2. Make sure you desktop client is running and the game activity is enabled in the discord settings.
 
 3. Reload the page and it should now show up what you are watching.
+
+note: If there is no page logo in the presence please provide one on my discord (minimum 512x512px)(Link below).
