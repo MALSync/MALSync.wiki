@@ -6,7 +6,7 @@ Discord unfortunately requires an application for communication. Please follow t
   b) After installation an **Important** message tab will open to install the program, click on the link to download the program.  
   c) After downloading the zip, unzip it.  
   d) Run exe file in the unzipped folder.  
-  e) if you want to automatically run the programm on startup, run the bat file.  
+  e) if you want to automatically run the programm on startup, open the bat file.  
 
 2. Make sure you desktop client is running and the game activity is enabled in the discord settings.
 
