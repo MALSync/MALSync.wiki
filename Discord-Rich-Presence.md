@@ -1,8 +1,8 @@
 Discord unfortunately requires an application for communication. Please follow the steps bellow:
-1. Install this extension and application  
+1. Install this extension and **application**  
 <a href="https://chrome.google.com/webstore/detail/discord-rich-presence/agnaejlkbiiggajjmnpmeheigkflbnoo" target="_blank">Chrome</a>  
 <a href="https://addons.mozilla.org/firefox/addon/discord-rich-presence/" target="_blank">Firefox</a>
 
-2. Make sure you desktop client is running and the game activity is enabled in the discord settings
+2. Make sure you desktop client is running and the game activity is enabled in the discord settings.
 
 3. Reload the page and it should now show up what you are watching.
