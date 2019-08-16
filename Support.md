@@ -1,3 +1,6 @@
+## Troubleshooting
+[First check the Troubleshooting section here](https://github.com/lolamtisch/MALSync/wiki/Troubleshooting)
+
 ## Questions or minor Problems
 Then join the [discord](https://discord.gg/cTH4yaw) chat server.  
   
