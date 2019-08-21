@@ -1,3 +1,4 @@
+![](https://i.imgur.com/ydnKVua.png)  
 Discord unfortunately requires an application for communication. Please follow the steps bellow:
 1. Install this extension and **application**  
   <a href="https://chrome.google.com/webstore/detail/discord-rich-presence/agnaejlkbiiggajjmnpmeheigkflbnoo" target="_blank">Chrome</a>   
