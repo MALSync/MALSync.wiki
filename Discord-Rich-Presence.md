@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/ydnKVua.png)  
 Discord unfortunately requires an application for communication. Please follow the steps bellow:
-1. Install this extension and **application**  
+1. Install this extension and **application**. It is a seperate extension independent of MAL-Sync.   
   <a href="https://chrome.google.com/webstore/detail/discord-rich-presence/agnaejlkbiiggajjmnpmeheigkflbnoo" target="_blank">Chrome</a>   
        <a href="https://addons.mozilla.org/firefox/addon/discord-rich-presence/" target="_blank">Firefox</a>  
   a) Click on your browser link above and install the extension.    
