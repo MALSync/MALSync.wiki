@@ -95,9 +95,14 @@ ___
 <details>
 <summary>[click]</summary> 
 
-Mal-sync needs to save some values into the tag section for some of its features. Possible fixes to that.
+Mal-sync needs to save some values into the tag section for some of its features. But if the extension is active it should be hidden.
 
-### I only have a few of these values in my list
+I dont want that, what can I do?  
+You can disable it in the options ('Use Tags/Notes').  
+
+Here are some ways how to get rid of the tags on the list:  
+
+### I only have a few of these values in my list  
 Then you can just remove them manually. Just click on small `edit` beneathe the tag and remove it.
 
 ### I have too many to delete them manually and I dont use MAL´s tag section.
@@ -105,7 +110,7 @@ You can simply untick the tags section in your profile settings and submit:
 https://myanimelist.net/editprofile.php?go=listpreferences
 
 ### I have too many to delete them manually but I use the tags section.
-Currently there is no fix here. An cleanup script will be added soon.
+Here you could use the build in cleanup script. Just go to the settings page and under ETC there is a button Clean Tags. Start it and let it finish
 
 </details>  
 
