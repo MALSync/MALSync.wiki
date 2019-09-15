@@ -17,4 +17,4 @@ The access token is saved localy* after the Simkl authentification process.
 * **Firebase realtime database**: https://firebase.google.com/support/privacy  
 The service is provided by google. The content is managed by us. It only contains a mapping database between the services and the supported pages. No personal data is saved or handled there. It is used to improve finding the correct sync target.
 
-\* The term localy here contains the storage sync API, which allows syncing of the data between browsers. It is completely handled by the used browser and not by MAL-Sync. Please Read your browser privacy policies for more information
+\* The term localy here contains the storage sync API, which allows syncing of the data between browsers. It is completely handled by the used browser and not by MAL-Sync. Please Read your browser privacy policy for more information
