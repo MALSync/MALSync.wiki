@@ -10,7 +10,7 @@
 *** -->
 
 
-### MyAnimeEntry entry is not correct
+### MyAnimeEntry / Anilist / Kitsu / Simkl entry is not correct
 <details>
 <summary>[click]</summary>
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif'>
