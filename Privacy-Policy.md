@@ -1,5 +1,3 @@
-## Privacy Policy
-
 Date revised: 15.09.2019  
 
 All data is saved localy* and is only transfered to the stated services bellow. All sensitive userdata usage and storage for these services is described in detail there. MAL-Sync has no control over what these external services collect and store, but if you are interested we linked the their privacy policies.
