@@ -6,10 +6,10 @@ Discord unfortunately requires an application for communication. Please follow t
   a) Click on your browser link above and install the extension.    
   b) After installation an **Important** message tab will open to install the program, click on the link to download the program.  
   c) After downloading the zip, unzip it.  
-  d) Run exe file in the unzipped folder.  
-  e) if you want to automatically run the programm on startup, then open the bat file.  
+  d) Run the exe file in the unzipped folder.  
+  e) if you want to automatically run the programm on startup, then just open the bat file.  
 
-2. Make sure you desktop client is running and the game activity is enabled in the discord settings.
+2. Make sure you desktop client is running and game activity is enabled in the discord settings.
 
 3. Reload the page and it should now show up what you are watching.
 
