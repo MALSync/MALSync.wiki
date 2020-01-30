@@ -8,7 +8,7 @@ url: app.plex.tv
 
 ### How to get it to work?
 MAL-Sync needs to retrive your current api-token. You only have to open any video and click on the red more option button.
-It revert to normal if everything is done and you are ready to go.
+It revert to normal if everything is done and you are ready to go. With some files you have to click on download to open a selction of download options.
 
 # Emby
 url: app.emby.media
