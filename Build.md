@@ -34,9 +34,9 @@ Just create a new folder for the page [here](https://github.com/MALSync/MALSync/
 The matching urls can be defined in the meta.json file. Keep in mind that when changing the urls you will have to execute `npm run build:webextension:assets` or for the userscript to restart the dev script for the urls to take effect.
 
 **Page interface:**  
-The script is split into two parts the overview and sync part. The sync page is where normaly the video player is found. The overview page normaly contains the episode list and the MAL-Sync UI is loaded there. The function `isSyncPage` decides what what page type is currently loaded.   
+The script is split into two parts the overview and sync part. The sync page is where normally the video player is found. The overview page normally contains the episode list and the MAL-Sync UI is loaded there. The function `isSyncPage` decides what what page type is currently loaded.   
 
 **init Function:**  
-The init function controlls the general timings. The `page.handlePage()` should be called when the website is ready for starting the sync/overview checks. The function can be called multiple times if the page has no reload between episodes for example.   
-Normaly it is enough to wait for the page load, but sometimes when the page heavily relies on javascript it could be that some data is still not loaded in the dom. Then you could use the utils function `utils.waitUntilTrue(function(){return condition;}, function(){...})` to wait until the dom elements exists.
+The init function controls the general timings. The `page.handlePage()` should be called when the website is ready for starting the sync/overview checks. The function can be called multiple times if the page has no reload between episodes for example.   
+Normally it is enough to wait for the page load, but sometimes when the page heavily relies on javascript it could be that some data is still not loaded in the dom. Then you could use the utils function `utils.waitUntilTrue(function(){return condition;}, function(){...})` to wait until the dom elements exists.
 If the website loads informations over ajax without page reloads. You can use the function `utils.urlChangeDetect(function() {...})` to help with that.
