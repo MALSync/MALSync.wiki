@@ -10,6 +10,8 @@ url: app.plex.tv
 MAL-Sync needs to retrive your current api-token. You only have to open any video and click on the red more option button.
 It revert to normal if everything is done and you are ready to go. With some files you have to click on download to open a selction of download options.
 
+[How to use it with a custom domain?](/MALSync/MALSync/wiki/Custom-Domains)
+
 # Emby
 url: app.emby.media
 ### Requirements
@@ -18,4 +20,11 @@ url: app.emby.media
 ### How to get it to work?
 MAL-Sync needs to retrieve your current api-token. Just open an page with an Anime overview page and a popup explaining how to get it should po pup.
 
+[How to use it with a custom domain?](/MALSync/MALSync/wiki/Custom-Domains)
+
+# jellyfin  
+
+### Requirements
+- [You have to add your custom domain](/MALSync/MALSync/wiki/Custom-Domains)
+- The series needs to have the genre `Anime` or it wont recognize it. If it has not add it by hand.
 
