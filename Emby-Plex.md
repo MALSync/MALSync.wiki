@@ -28,3 +28,9 @@ MAL-Sync needs to retrieve your current api-token. Just open an page with an Ani
 - [You have to add your custom domain](/MALSync/MALSync/wiki/Custom-Domains)
 - The series needs to have the genre `Anime` or it wont recognize it. If it has not add it by hand.
 
+# Komga  
+
+### Requirements
+- [You have to add your custom domain](/MALSync/MALSync/wiki/Custom-Domains)
+- By default "books" are recognized as chapters. If you want "books" to be recognized as volumes then you have to tag that manga in komga as 'Volume' or 'Volumes'
+
