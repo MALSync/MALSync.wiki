@@ -25,7 +25,7 @@ npm run dev:webextension:content
 npm run dev:webextension:background
 ```
 ### Adding a new page
-Example: https://github.com/MALSync/MALSync/blob/master/src/pages/MangaNelo/  
+Example: https://github.com/MALSync/MALSync/blob/master/src/pages/MangaNato/  
 You are free to add support for new pages, but you will somewhat be responsible to fix it. Just let me know beforehand in [Discord](https://discordapp.com/invite/cTH4yaw).  
 
 **File Structure:**  
