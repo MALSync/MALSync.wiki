@@ -6,7 +6,7 @@ All data is saved locally* and is only transferred to the stated services below.
 
 
 * **MyAnimeList**: https://myanimelist.net/about/privacy_policy  
-The currently active session cookie is used for accessing MAL. This cookie is never saved and is handled by the browser's extension API.
+The access token is saved locally* after the MyAnimeList authentication process.
 
 * **Anilist**: https://anilist.co/terms  
 The access token is saved locally* after the Anilist authentication process.
