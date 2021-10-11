@@ -26,6 +26,7 @@ npm run dev:webextension:background
 ```
 ### Adding a new page
 Example: https://github.com/MALSync/MALSync/blob/master/src/pages/MangaNato/  
+Quicksearch Example: https://github.com/MALSync/MALSync/blob/master/src/pages/Mangadex/meta.json#L2  
 You are free to add support for new pages, but you will somewhat be responsible to fix it. Just let me know beforehand in [Discord](https://discordapp.com/invite/cTH4yaw).  
 
 **File Structure:**  
