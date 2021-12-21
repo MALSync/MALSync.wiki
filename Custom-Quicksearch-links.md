@@ -1,4 +1,3 @@
-# Custom Quicksearch links
 It is possible to add custom searchlinks to the sidebar.  
 > Just click on the quicklinks section    
 
