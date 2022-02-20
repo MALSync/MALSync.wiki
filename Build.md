@@ -35,7 +35,7 @@ Just create a new folder for the page [here](https://github.com/MALSync/MALSync/
 The matching urls can be defined in the meta.json file. Keep in mind that when changing the urls you will have to execute `npm run build:webextension:assets` or for the userscript to restart the dev script for the urls to take effect.
 
 **Page interface:**  
-The script is split into two parts the overview and sync part. The sync page is where normally the video player is found. The overview page normally contains the episode list and the MAL-Sync UI is loaded there. The function `isSyncPage` decides what what page type is currently loaded.   
+The script is split into two parts the overview and sync part. The sync page is where normally the video player is found. The overview page normally contains the episode list and the MAL-Sync UI is loaded there. The function `isSyncPage` and `isOverviewPage` decides what what page type is currently loaded.   
 
 **init Function:**  
 The init function controls the general timings. The `page.handlePage()` should be called when the website is ready for starting the sync/overview checks. The function can be called multiple times if the page has no reload between episodes for example.   
