@@ -13,7 +13,7 @@ url: app.emby.media
 - The series needs to have the genre `Anime` or it wont recognize it. If it has not add it by hand.
 
 ### How to get it to work?
-MAL-Sync needs to retrieve your current api-token. Just open an page with an Anime overview page and a popup explaining how to get it should popup.
+MAL-Sync needs to retrieve your current api-token. Just open an page with an Anime overview page and a popup explaining how to get it should pop-up.
 
 [How to use it with a custom domain?](/MALSync/MALSync/wiki/Custom-Domains)
 
