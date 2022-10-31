@@ -39,14 +39,6 @@ https://malsync.moe/pwa/#/settings/customDomains
 Data could be corrupt throw another sync utilities. Please remove it from Mal and re add it. 
 </details>
 
-### Firefox can't use MAL session
-
-<details>
-<summary>[click]</summary>  
-
-Revert the option `network.cookie.cookieBehavior` and `privacy.firstparty.isolate` on the page `about:config` back to default [0]. Make sure to restart the browser!
-</details>
-
 ### Auto fullscreen doesn't work in firefox
 
 <details>
