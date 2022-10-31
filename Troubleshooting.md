@@ -9,6 +9,14 @@
 
 *** -->
 
+### Player or website not being detected
+<details>
+<summary>[click]</summary>
+If you have problems with a player or page not being detected, then first check if there are new permissions on the page below. Try to remove them all once and re add them. If it still does not work let us know on Discord.   
+
+https://malsync.moe/pwa/#/settings/customDomains 
+</details>  
+
 
 ### MyAnimeEntry / Anilist / Kitsu / Simkl entry is not correct
 <details>
