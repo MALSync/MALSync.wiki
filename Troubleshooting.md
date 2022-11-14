@@ -39,10 +39,18 @@ https://malsync.moe/pwa/#/settings/customDomains
 Data could be corrupt throw another sync utilities. Please remove it from Mal and re add it. 
 </details>
 
-### Auto fullscreen doesn't work in firefox
+### Auto fullscreen doesn't work
 
 <details>
 <summary>[click]</summary> 
+
+Browsers block fullscreen if there is no user input. So it does not work for player with autostart. It works if you have to click on the start button.
+
+Disable this security feature on Chromium based browsers:
+
+Not possible
+
+Disable this security feature on Firefox:
 
 On the `about:config` page search for the following key and set it to false
 
