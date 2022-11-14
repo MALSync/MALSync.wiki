@@ -44,7 +44,7 @@ Data could be corrupt throw another sync utilities. Please remove it from Mal an
 <details>
 <summary>[click]</summary> 
 
-Browsers block fullscreen if there is no user input. So it does not work for player with autostart. It works if you have to click on the start button.
+Browsers block fullscreen if there is no user input. So it does not work for player with autoplay. It works if you have to click on the start button.
 
 **Disable this security feature on Chromium based browsers:**
 
