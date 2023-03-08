@@ -14,3 +14,8 @@ AniList
 * [Adding manga](https://anilist.co/edit/manga/new)
 
 * [Database guidelines](https://anilist.gitbook.io/submission-manual/)
+
+Kitsu
+-----
+* [Adding anime](https://www.kitsu-stuff.com/anime-db-request)
+* [Adding manga](https://www.kitsu-stuff.com/manga-db-request)
