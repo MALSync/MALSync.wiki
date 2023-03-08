@@ -1,6 +1,6 @@
 # MAL-Sync
 
-Date revised: 15.09.2021  
+Date revised: 08.03.2023  
 
 All data is saved locally* and is only transferred to the stated services below. All sensitive user data usage and storage for these services is described in detail there. MAL-Sync has no control over what these external services collect and store, but if you are interested we linked their privacy policies underneath.
 
@@ -16,6 +16,9 @@ The email and password are required to access the service. They are directly sen
 
 * **Simkl**: https://simkl.com/about/policies/privacy  
 The access token is saved locally* after the Simkl authentication process.
+
+* **Shikimori**: https://shikimori.one/privacy  
+The access token is saved locally* after the Shikimori authentication process.
 
 * **Firebase realtime database**: https://firebase.google.com/support/privacy  
 The service is provided by Google. The content is managed by us. It is used for some data the extension needs to work. No personal data is saved or handled there.
