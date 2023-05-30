@@ -4,6 +4,7 @@ The Emby and Plex implementations are not that straight forward as the other pag
 url: app.plex.tv
 ### Requirements
 - The library name has to contain the word anime, this is needed to make sure it does not try to sync western movies.
+- Sometimes Plex returns wrong data. Disabling remote access and enabling it once fixes it.
 
 [How to use it with a custom domain?](/MALSync/MALSync/wiki/Custom-Domains)
 
