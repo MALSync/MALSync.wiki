@@ -4,7 +4,7 @@ Discord unfortunately requires an application for communication. Only works with
   <a href="https://chrome.google.com/webstore/detail/discord-rich-presence/agnaejlkbiiggajjmnpmeheigkflbnoo" target="_blank">Chrome</a>   
        <a href="https://addons.mozilla.org/firefox/addon/discord-rich-presence/" target="_blank">Firefox</a>  
   a) Click on your browser link above and install the extension.    
-  b) After installation an **Important** message tab will open to install the program, click on the link to download the program.  
+  b) After installation an **Important** message tab will open to install the program, click on the link to download the [program](https://github.com/lolamtisch/Discord-RPC-Extension/releases/latest).  
   c) After downloading the zip, unzip it.  
   d) Run the exe file in the unzipped folder.  
   e) if you want to automatically run the programm on startup, then just open the bat file.  
