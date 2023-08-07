@@ -44,4 +44,6 @@ The init function controls the general timings. The `page.handlePage()` should b
 Normally it is enough to wait for the page load, but sometimes when the page heavily relies on javascript it could be that some data is still not loaded in the dom. Then you could use the utils function `utils.waitUntilTrue(function(){return condition;}, function(){...})` to wait until the dom elements exists.
 If the website loads informations over ajax without page reloads. You can use the function `utils.urlChangeDetect(function() {...})` to help with that.
 
+It is normal that the page build fails and can be ignored.
+
 Do not commit changes from README.md, pages.md, pages/list.json when adding/updating a page.
