@@ -13,7 +13,7 @@ AniList
 * [Adding anime](https://anilist.co/edit/anime/new)
 * [Adding manga](https://anilist.co/edit/manga/new)
 
-* [Database guidelines](https://anilist.gitbook.io/submission-manual/)
+* [Database guidelines](https://submission-manual.anilist.co/)
 
 Kitsu
 -----
