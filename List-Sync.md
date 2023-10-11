@@ -5,5 +5,6 @@ This is the only mode that is currently Implemented. It simply overwrites all sl
 
 ### X exists on page Y, but it doesn't sync it
 The relation between the entries is done over the mal IDs that are provided by anilist/kitsu. Check if they are correct. If not you will have to correct them on kitsu/anilist for the sync to work.
+[Here you can find where to correct them](https://github.com/MALSync/MALSync/wiki/MAL-addition).
 
 **Background sync runs once a day**
