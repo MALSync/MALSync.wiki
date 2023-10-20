@@ -44,6 +44,7 @@ The init function controls the general timings. The `page.handlePage()` should b
 Normally it is enough to wait for the page load, but sometimes when the page heavily relies on javascript it could be that some data is still not loaded in the dom. Then you could use the utils function `utils.waitUntilTrue(function(){return condition;}, function(){...})` to wait until the dom elements exists.
 If the website loads informations over ajax without page reloads. You can use the function `utils.urlChangeDetect(function() {...})` to help with that.
 
-It is normal that the page build fails and can be ignored.
+**tests.json:**  
+Please add a test file with at least one testcase for both the overview and sync page. If the page has some edgecases it is a good idea to add them too. The test can be executed with `npm run test:headless <name in tests.json>`. You do not need to verify the tests. If it does not work just commit it as is. We will make sure the test runs correctly after the pull request is created. So expect the page test to fail until the first review from our side.
 
 Do not commit changes from README.md, pages.md, pages/list.json when adding/updating a page.
