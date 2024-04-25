@@ -56,6 +56,8 @@ On the `about:config` page search for the following key and set it to false
 
 ```full-screen-api.allow-trusted-requests-only```
 
+Harden firefox: https://github.com/MALSync/MALSync/issues/2383#issuecomment-2076692623
+
 </details>
 
 ### Cannot open MAL-links from miniMAL on 9anime  
