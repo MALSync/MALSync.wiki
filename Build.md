@@ -11,6 +11,11 @@ Windows:
 npm install   
 npm run build:win
 ```
+
+Additionally the following script has to be executed if you want to test it on firefox. Do not execute this if you are using a chromium based browser for testing:
+```
+npm run build:webextension:firefox
+```
 The userscipt and webextension can then be found in the `dist` folder.
 
 ### Dev
@@ -34,7 +39,7 @@ You are free to add support for new pages, but you will somewhat be responsible 
 **File Structure:**  
 The interface for the page script can be found in the `pageInterface` in this [file](https://github.com/lolamtisch/MALSync/blob/master/src/pages/pageInterface.ts) (attributes with a `?` are optional).  
 Just create a new folder for the page [here](https://github.com/MALSync/MALSync/tree/master/src/pages), just like the other pages are implemented and then import it in this [file](https://github.com/lolamtisch/MALSync/blob/master/src/pages/pages.ts).  
-The matching urls can be defined in the meta.json file. Keep in mind that when changing the urls you will have to execute `npm run build:webextension:assets` or for the userscript to restart the dev script for the urls to take effect.
+The matching urls can be defined in the meta.json file. Keep in mind that when changing the urls you will have to execute `npm run assets` or `npm run assets:firefox` for firefox. Restarting the userscript dev script is enough for the urls to take effect.
 
 **Page interface:**  
 The script is split into two parts the overview and sync part. The sync page is where normally the video player is found. The overview page normally contains the episode list and the MAL-Sync UI is loaded there. The function `isSyncPage` and `isOverviewPage` decides what what page type is currently loaded.   
