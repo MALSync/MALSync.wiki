@@ -35,3 +35,8 @@ MAL-Sync needs to retrieve your current api-token. Just open an page with an Ani
 ### Requirements
 - [You have to add your custom domain](/MALSync/MALSync/wiki/Custom-Domains)
 
+
+# Kavita
+
+### Requirements
+- [You have to add your custom domain](/MALSync/MALSync/wiki/Custom-Domains)
