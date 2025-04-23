@@ -13,7 +13,7 @@ src/pages-chibi/pageInterface.ts
 
 Study this interface carefully as it's your primary reference for implementation. Each method and property is documented with TypeScript comments explaining its purpose and requirements.
 
-## Quick Start Guide
+## Quick Start Guide (Chromium)
 This guide walks you through creating your first working implementation state, which will serve as a starting point.
 
 1. Create a new implementation in `src/pages-chibi/implementations/<yourSite>/main.ts`:
@@ -115,9 +115,10 @@ Note: You do not need to verify that the tests work. If they don't work initiall
 
 4. `npm run build:webextension` to build the extensions
 
-5. Now you can load the extension from the folder `dist/webextension` and test it.
+5. Go to the extensions page of the browser (`chrome://extensions/`), enable **Developer mode**, click **Load unpacked** and point it to the folder 
+ `dist/webextension`.
 
-6. `npm run dev:webextension:content` to start the watch build and continue to extend the implementation according to the pageInterface.
+6. The `npm run dev:webextension:content` command starts a development process that builds your web extension's content scripts, watches for changes in your source files, and automatically rebuilds when changes are detected. You can now proceed with the page implementation. The example implementation provided earlier is the smallest possible implementation, for a more full featured implementation look into the pageInterface in how to extend it.
 
 ## ChibiScript
 ChibiScript operations can be chained together, similar to jQuery, with each operation taking the output of the previous one as input. The chain must end with `.run()` to execute.
