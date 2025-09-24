@@ -163,7 +163,13 @@ $c.querySelector('.title')  // Find element
 ```
 
 ### Functions
-All possible chainable  ChibiScript functions can be found in the folder `src/chibiScript/functions`. They are documented and fully typed, meaning you can fully rely on your IDE.
+All possible chainable  ChibiScript functions can be found in the folder `src/chibiScript/functions`. They are documented and fully typed, meaning you can fully rely on your IDE. Parameter defined as `ChibiParam<string>` take both the generic type (string) or a ChibiScript that resolves to that type.
+
+```typescript
+// concat(value: ChibiParam<string>);
+$c.string('Hello').concat(' World').run();
+$c.string('Hello').concat($c.string(' World').run()).run();
+```
 
 ## Getting Help
 1. Study the `PageInterface` definition in `src/pages-chibi/pageInterface.ts`
