@@ -1,3 +1,10 @@
+### Requirements
+
+```text
+node: >=22.12.0
+npm: >=8.0.0
+```
+
 ### Initial Build
 First clone the repository to a folder.
 
