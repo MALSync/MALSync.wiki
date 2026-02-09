@@ -98,9 +98,9 @@ This guide walks you through creating your first working implementation state, w
          return $c.url().split("/").slice(0, 5).join("/").run();
 
          return $c
-           .string(YourSite.domain)
-           .concat("/series/")
+           .string("/series/")
            .concat($c.this("sync.getIdentifier").run())
+           .urlAbsolute()
            .run();
        },
        getEpisode($c) {
