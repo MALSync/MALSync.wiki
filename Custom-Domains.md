@@ -3,7 +3,7 @@ Custom domains can be added in the settings behind the button with the label `Cu
 This feature is extension exlusive.
 
 Examples:  
-`https://192.168.187.2/*`  
+`https://192.168.187.2:2323/*`  
 `https://localhost/*`  
 `http://somedomain.com/path/*`  
 `http://somedomain.org/path/*`  
