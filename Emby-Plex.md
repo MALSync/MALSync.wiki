@@ -22,7 +22,7 @@ MAL-Sync needs to retrieve your current api-token. Just open an page with an Ani
 
 ### Requirements
 - [You have to add your custom domain](/MALSync/MALSync/wiki/Custom-Domains)
-- The series needs to have the genre `Anime` or it wont recognize it. If it has not add it by hand. Alternative the word anime has to exist in the folder path.
+- The Season (not the series) needs to have the genre `Anime` or it wont recognize it. If it has not add it by hand. Alternative the word anime has to exist in the folder path.
 
 # Komga  
 
