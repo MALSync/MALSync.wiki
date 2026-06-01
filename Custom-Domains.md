@@ -7,3 +7,5 @@ Examples:
 `https://localhost/*`  
 `http://somedomain.com/path/*`  
 `http://somedomain.org/path/*`  
+
+note: In chrome do **not** use `*://` and instead use `http://` `https://`
